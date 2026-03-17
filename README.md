@@ -1,29 +1,24 @@
+# 🗜️ Java Systems: File Packer & Unpacker
 
-# 🗜️ Java File Packer & Unpacker
+### 📝 Overview
+A Core Java system utility for secure file aggregation and restoration. It handles byte-level processing to merge multiple files into a single encrypted archive while maintaining metadata integrity.
 
-## 📝 Overview
+### 🚀 Technical Features
+* **System Aggregation:** Consolidates directory files into a unified archive.
+* **Data Integrity:** Preserves file names and sizes via internal metadata tracking.
+* **Security Integration:** Implements XOR-based encryption/decryption.
+* **Stream Processing:** Uses `FileInputStream` and `FileOutputStream` for efficient byte-level I/O management.
 
-A console-based Core Java application that merges multiple files from a directory into a single encrypted archive and restores them using stored metadata and decryption logic.
+### 🛠️ Tech Stack
+* **Language:** Java (JDK 8+)
+* **Core API:** `java.io` (Advanced Stream Handling)
+* **Interface:** Console (CUI)
 
-## 🚀 Features
+### ▶️ How to Run
+```bash
+# Compile
+javac src/*.java
 
-* Packs multiple files into one archive
-* Preserves file name and size (metadata)
-* XOR-based encryption & decryption
-* Byte-level file processing
-
-## 🛠️ Tech Stack
-
-* Java (Core Java)
-* FileInputStream / FileOutputStream
-* Console (CUI)
-
-## ▶ How to Run
-
-```
-javac src/Packer.java
-javac src/Unpacker.java
-
+# Run System
 java -cp src Packer
 java -cp src Unpacker
-```
